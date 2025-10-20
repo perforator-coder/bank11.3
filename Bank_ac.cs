@@ -13,6 +13,11 @@ namespace bank11._3
         private bool er_name;
         private bool er_balans;
 
+        public Bank_ac(int credit) { 
+            Balans = credit;        
+        }
+        public Bank_ac() { 
+        }
         public string Name {
             get { return name; }
             set {

@@ -10,16 +10,8 @@ namespace bank11._3
     {
         static void Main(string[] args)
         {
-            Bank_ac input_info = new Bank_ac();
-            Console.Write("Введите имя баланса:");
-            string input_name = Console.ReadLine();
-            Console.Write("Ввидите начальный балланс:");
-            if (int.TryParse(Console.ReadLine(), out int input_bala) == false) {
-                Console.WriteLine("Ошибка:Не корректный ввод.");
-                return;
-            }
-            input_info.Name = input_name;
-            input_info.Balans = input_bala;
+            Bank_ac input_info = new Bank_ac(5000);
+
             input_info.Depos(1000);
             input_info.Withdraw(1000);
             input_info.Withdraw(1000);
